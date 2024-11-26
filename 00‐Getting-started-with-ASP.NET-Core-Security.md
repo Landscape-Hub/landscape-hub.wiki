@@ -62,7 +62,8 @@ Auth Providers are also called services, like Identity Server like Duende.Identi
 
 Intro to OpendID Connect 
 
-Is a simple identity layer on top of the OAuth2 protocol. An applicaiton can request an identity token next to an access token if needs one, this **identity token** is used to sign to a client application while the same application uses the **access token** to access an api like 
+Is a simple identity layer on top of the OAuth2 protocol. An application can request an identity token next to an access token if needs one, this **identity token** is used to sign to a client application while the same application uses the **access token** to access an api like.
+
  
 
 
