@@ -64,6 +64,10 @@ Intro to OpendID Connect
 
 Is a simple identity layer on top of the OAuth2 protocol. An application can request an identity token next to an access token if needs one, this **identity token** is used to sign to a client application while the same application uses the **access token** to access an api like.
 
+_**Summary**_
+
+_**Identity and Access Management (IAM) belongs to a central location, a central identity provider (IDP) is part of such an IAM SYSTEM.**_
+_**The IDP must implement protocols that safely allow authentication and authorization: OpenID Connect and OAuth2.**_
  
 
 
