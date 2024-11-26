@@ -54,8 +54,9 @@ Intro to OAuth2
 
 is an open protocol to allow secure authorization in a simple and standard method from web, mobile and desktop applications.
 
-we can learn is all about authorization, we can authorise a client application to access an API. oaUTH 2 Ddefines an access token and the client application can request such access token and pass it to the api to gain access to that api
+we can learn is all about authorization, we can authorize a client application to access an API. oaUTH 2 Ddefines an access token and the client application can request such access token and pass it to the api to gain access to that api
 
+Not all apps are created equal, server side apps have different means to store secrets, or an angular app which runs on the client and cannot be trusted by dfeault. So OAuth2 defines how an application can securely get such a token from a security token service or in other words how a client application can achieve authorization. 
 
 
  
