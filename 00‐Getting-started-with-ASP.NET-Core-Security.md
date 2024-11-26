@@ -52,6 +52,10 @@ but our Client apps require proof of identity, who the use is, and often need so
 
 Intro to OAuth2
 
+is an open protocol to allow secure authorization in a simple and standard method from web, mobile and desktop applications.
+
+we can learn is all about authorization, we can authorise a client application to access an API. oaUTH 2 Ddefines an access token and the client application can request such access token and pass it to the api to gain access to that api
+
 
 
  
