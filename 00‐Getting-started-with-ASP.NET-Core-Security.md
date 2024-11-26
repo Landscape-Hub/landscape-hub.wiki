@@ -10,3 +10,58 @@ Securely accessing APIs from those client applications
 Integrating an identity provide with a user database and other identity providers
 
 Getting ready for production and deploying the identity provider
+
+Pre-requisites and Tooling, to better understand we need to know
+
+Good knowledge of c# 12 and some of building asp.net core web applications or web APIs.
+
+Tooling
+
+Jetbrain's Rider or Visual Studio 2022, or Visual Studio Code (Mac/Linux)
+
+When installing make sure you have the ASP.NET and web development selected.
+Download the .NET for windows / Mac (.NET SDK)
+dotnet.microsoft.com/en-us/download
+
+Application Architectures and Security
+
+API not longer lives in the same domain, server app talks API but talks to google API for maps integration, and those change because we build client side web apps, mobile apps that communicate with apis and apis that communicate apis, so we cannot longer protect, mobile or js apps run at client level, if they need to talk to the api that api needs to be public. 
+
+User credentials should be handled by another component a CENTRAL IDENTITY PROVIDER handles common identity related tasks. 
+The other way is finding a way to ensure that the tokens are safe enough for both authentication and authorisation, a protocol that's safe for both.
+
+Finding the CENTRAL IDENTITY PROVIDER 
+Working toward a central identity provider. it's the responability of an identity provider to authetnica the user and if needed safely provide proof of identity to an application. Also will let uses manage their accounts. Why do we use them ? 
+
+user registration and management 
+locking users out
+password policies strength and retes
+
+.. tedious prone to change
+
+Handel them in a central location and reuse them across applications.
+
+Passwords: to safely store password we need to use key stretching algorithms to discourage decrypting the password for the time it takes.
+And some other systems might require certificates, other system might require a second or third factor of authentication.
+
+User are accounts are re-used across applications, identity and access management related tasks are common concerns, safely storing account related info is prone to change, means of authentication are added or changed.
+
+Users will use the identity provider to prove who they say they are.
+
+but our Client apps require proof of identity, who the use is, and often need some from of authoriZation to access the api on behalf of the User, or to access 3rd party APIS.
+
+Intro to OAuth2
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
