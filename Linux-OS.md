@@ -56,7 +56,7 @@ In Linux - everything start from ‘/ ’
 
 
 
-**File System Structure in Linux: **
+# **File System Structure in Linux: **
 1. / (Root Directory)
 The top-most directory in the file system.
 All other directories, files, and devices are accessed from here.
@@ -139,7 +139,7 @@ Files here are typically cleared at reboot.
 
 
 
-**list of commonly used Linux commands**
+# **list of commonly used Linux commands**
 
 
 `_1. Basic File and Directory Commands_`
