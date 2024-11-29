@@ -62,7 +62,16 @@ Ls -l = will show all the file and folder in the directory
 In windows - everythings start from ‘D’
 In Linux - everything start from ‘/’
 
+## **Changing Permissions**
+You can modify file permissions using the chmod command.
 
+Symbolic Mode
+Change permissions using letters:
+
+u = owner
+g = group
+o = others
+a = all (owner, group, and others)
 
 # **File System Structure in Linux: **
 1. / (Root Directory)
