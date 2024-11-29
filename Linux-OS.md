@@ -1,10 +1,17 @@
 **IMPORT THINGS TO REMEMBER IN LINUX**
-Linux has super-user called root - from where you can create, modify, delete accounts and make changes to the system config files
-It is case - sensitive system
-Avoid using spaces when creating files and directories. It does not like space. Indeed we can use hyphens or Dash 
-Linux karel is not an operating system, it is a small software within linux OS that takes commands from users and pass them to system hardware or peripherals
-Linux is mostly CLI not GUI ( CLI = Command line interface GUI = graphical user interface)
-It is very flexible 
+1. Linux has super-user called root - from where you can create, modify, delete accounts and make changes to the system config files
+
+2. It is case - sensitive system
+
+3. Avoid using spaces when creating files and directories. It does not like space. Indeed we can use hyphens or Dash 
+
+4. Linux karel is not an operating system, it is a small software within linux OS that takes commands from users and pass them to system 
+
+5. hardware or peripherals
+
+6. Linux is mostly CLI not GUI ( CLI = Command line interface GUI = graphical user interface)
+
+7. It is very flexible 
 
 
 **Access to Linux System **
