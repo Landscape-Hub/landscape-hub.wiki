@@ -1,7 +1,7 @@
-**IMPORT THINGS TO REMEMBER IN LINUX**
+# **IMPORT THINGS TO REMEMBER IN LINUX**
 1. Linux has super-user called root - from where you can create, modify, delete accounts and make changes to the system config files
 
-2. It is case - sensitive system
+2. Case Sensitivity: File and directory names are case-sensitive (File.txt and file.txt are different).
 
 3. Avoid using spaces when creating files and directories. It does not like space. Indeed we can use hyphens or Dash 
 
@@ -12,6 +12,14 @@
 6. Linux is mostly CLI not GUI ( CLI = Command line interface GUI = graphical user interface)
 
 7. It is very flexible 
+
+8. Hierarchical Structure: Files and directories are organized in a tree-like structure starting at /.
+
+9. Everything is a File: In Linux, everything is treated as a file, including hardware devices, directories, and even sockets.
+
+10. File Permissions: Each file has specific permissions for the owner, group, and others (read, write, execute).
+
+
 
 
 **Access to Linux System **
@@ -47,12 +55,12 @@ It is a system used by an OS to manage files - how data is saved or retrieved.
 OS store the files and directory is an organised and structure way
 Prefine folders in os
 
-**In Linux file system **
+**Linux file system **
 Cd / = from root directory  to any directory 
 Cd / = to bring back to root
 Ls -l = will show all the file and folder in the directory 
 In windows - everythings start from ‘D’
-In Linux - everything start from ‘/ ’
+In Linux - everything start from ‘/’
 
 
 
