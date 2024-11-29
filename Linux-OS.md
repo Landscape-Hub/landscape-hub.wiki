@@ -69,9 +69,15 @@ Symbolic Mode
 Change permissions using letters:
 
 u = owner
+
 g = group
+
 o = others
+
 a = all (owner, group, and others)
+
+
+
 
 # **File System Structure in Linux: **
 1. / (Root Directory)
