@@ -428,24 +428,23 @@ Others (everyone else) also have read (r) and execute (x) permissions, but no wr
 
 
 ## Navigate to file system: 
-Cd 
-Pwd = which directory i am currently in (Print Working Directory)
-Ls = list = list of directory 
 
-Ls -l
-Cd /
+pwd = which directory i am currently in (Print Working Directory)
+ls = list = list of directory 
+
+ls -l
+cd /
+
 “ - “ = file 
 “ d “= directory / folder
 
 
-cd .. = one backward 
+cd .. = one step backward 
 
-Cd / = root folder 
+cd / = root folder 
 
 
 ### Linux file and directory properties 
-
-Ls -l
 
 d= start with = a directory 
 l = start with = a link 
