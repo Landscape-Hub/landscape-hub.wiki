@@ -355,3 +355,128 @@ alias: Creates a shortcut for a command.
 Example: alias ll='ls -la'
 
 history: Shows previously executed commands.
+
+
+
+
+
+## Changing Permissions
+You can modify file permissions using the chmod command.
+Symbolic Mode
+Change permissions using letters:
+u = owner
+g = group
+o = others
+a = all (owner, group, and others)
+
+
+
+
+
+
+
+The string drwxr-xr-x is a representation of file permissions in Unix/Linux systems. Each character in the string has a specific meaning, divided into 4 parts:
+
+## Breaking it Down
+1. The First Character: File Type
+d: Indicates a directory.
+-: Indicates a regular file.
+l: Indicates a symbolic link.
+Other possible types include:
+b: Block device
+c: Character device
+s: Socket
+p: Named pipe (FIFO)
+In this case:
+d means it's a directory.
+2. The Next 9 Characters: Permissions
+These are divided into 3 groups of 3 characters (owner, group, others).
+Format:
+lua
+Copy code
+rwxr-xr-x
+| | | | |
+| | | | +--- Permissions for "others" (anyone not the owner or in the        group).
+| | | +----- Permissions for the "group" (users in the same group as the file owner).
+| | +------- Permissions for the "owner" (the user who owns the file).
+
+Each group can include the following permissions:
+r (read): Permission to read the file or list the directory contents.
+w (write): Permission to modify the file or directory (e.g., create/delete files in it).
+x (execute): Permission to execute the file (if it's a script or program) or access the directory.
+If a permission is missing, it's replaced with -.
+Breakdown in rwxr-xr-x:
+rwx (owner):
+r: Read
+w: Write
+x: Execute
+The owner can read, write, and execute the file or directory.
+r-x (group):
+r: Read
+-: No write permission
+x: Execute
+Users in the group can read and execute, but not write.
+r-x (others):
+Same as the group: read and execute only.
+3. Example Interpretation:
+drwxr-xr-x:
+A directory (d).
+Owner has read (r), write (w), and execute (x) permissions.
+Group members have read (r) and execute (x) permissions, but no write permission (-).
+Others (everyone else) also have read (r) and execute (x) permissions, but no write permission (-).
+
+
+
+## Navigate to file system: 
+Cd 
+Pwd = which directory i am currently in (Print Working Directory)
+Ls = list = list of directory 
+
+Ls -l
+Cd /
+“ - “ = file 
+“ d “= directory / folder
+
+
+cd .. = one backward 
+
+Cd / = root folder 
+
+
+### Linux file and directory properties 
+
+Ls -l
+
+d= start with = a directory 
+l = start with = a link 
+- = start with = a file
+
+
+
+# Linux file type 
+“-” = regular file = text files , executable file, images , video etc, it can contain any kind of data
+“d”  = directory / folder
+“l”  = link = link to other file = 2 types = soft link , hard link 
+“c”  = Special file or device file = hardware devices = os created as a file= 
+“s”  = socket = network communication 
+“p”  = named pipe = FIFO = INTERPROCESS COMMUNICATION 
+“b”  = block device = external devices = hard drive / usb drive 
+
+
+### What is ROOT 
+3 types 
+Root Account: “root” is an account or a user account on linux machine and it is the most powerful account which has access to all commands and files / administer account 
+Root as “/” = the very directory in Linux is also referred as root directory.
+Root home directory = the root user account alos has a directory located /root  which is called root home directory 
+
+### Change password: 
+Command = passwd userid
+
+If we type only ‘passwd’ command - it will change my root password. So always use -  
+‘passwd userid’   password with user id 
+
+
+### File System paths 
+Absulate path 
+Relative Path
+
