@@ -476,6 +476,6 @@ If we type only ‘passwd’ command - it will change my root password. So alway
 
 
 ### File System paths 
-Absulate path 
-Relative Path
+- Absulate path 
+- Relative Path
 
