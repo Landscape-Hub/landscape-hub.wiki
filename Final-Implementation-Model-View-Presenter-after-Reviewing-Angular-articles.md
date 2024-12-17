@@ -882,4 +882,41 @@ test('fetches services successfully', () => {
 
 ---
 
-This refactored approach combines **smaller hooks** into a cohesive **CRUD Presenter**, making the design more modular, testable, and reusable across different components. Let me know if you need further refinements or enhancements!
+5. Using the Composed Presenter in Feature Libraries
+
+The composed presenter can now be used in different feature libraries to manage services:
+
+Container Component (apps/landscape-manager)
+
+ServiceListContainer.tsx:
+
+import React from 'react';
+import { useServicePresenter } from '@myorg/presenters';
+import { ServiceList } from '@myorg/components';
+
+const ServiceListContainer: React.FC = () => {
+  const {
+    services,
+    isLoading,
+    error,
+    handleSelectService,
+    handleCreateService,
+    handleUpdateService,
+    handleDeleteService,
+  } = useServicePresenter();
+
+  if (isLoading) return <p>Loading services...</p>;
+  if (error) return <p style={{ color: 'red' }}>{error}</p>;
+
+  return (
+    <div>
+      <h1>Service Management</h1>
+      <ServiceList services={services} onSelectService={handleSelectService} />
+      {/* Add buttons or forms to call handleCreateService, handleUpdateService, handleDeleteService */}
+    </div>
+  );
+};
+
+export default ServiceListContainer;
+
+With this setup, different feature libraries or apps can import the composed presenter and reuse its functionality to manage their domain-specific services.
